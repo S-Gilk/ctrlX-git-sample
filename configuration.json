@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.boschrexroth.com/ctrlx-automation/ctrlx-core/solutions/configuration.v1.schema.json",
+  "device": "SGILK-ctrlX-X3",
+  "user": "engineer",
+  "apps": [
+    {
+      "name": "bare",
+      "version": "1.0"
+    },
+    {
+      "name": "core24",
+      "version": "20260317"
+    },
+    {
+      "name": "rexroth-arch01-hw",
+      "title": "Hardware Support",
+      "version": "4.6.1"
+    },
+    {
+      "name": "rexroth-arch01-kernel",
+      "title": "Realtime Kernel",
+      "version": "6.12.40-ctrlx-56"
+    },
+    {
+      "name": "rexroth-automationcore",
+      "title": "Automation Core",
+      "version": "4.6.2",
+      "appDirectories": [
+        {
+          "name": "datalayer",
+          "description": "Data Layer",
+          "icon": "ctrlx-ic-data-layer",
+          "copyOnLoad": true
+        },
+        {
+          "name": "framework",
+          "description": "Framework",
+          "icon": "bosch-ic-cubes",
+          "copyOnLoad": true
+        },
+        {
+          "name": "scheduler",
+          "description": "Scheduler: Tasks, callables and timing settings",
+          "icon": "bosch-ic-cycletime-eighth",
+          "copyOnLoad": true
+        },
+        {
+          "name": "script",
+          "description": "Scripts configurations",
+          "icon": "bosch-ic-document-code-stack",
+          "copyOnLoad": true
+        },
+        {
+          "name": "scripts",
+          "description": "Scripts will be executed by script runner",
+          "icon": "bosch-ic-document-code-stack",
+          "copyOnLoad": true,
+          "writeProtected": false
+        },
+        {
+          "name": "synchronization",
+          "description": "Synchronization: Instances",
+          "icon": "bosch-ic-clock",
+          "copyOnLoad": true
+        },
+        {
+          "name": "trace",
+          "description": "Trace: Enabling states - messages, warnings, errors",
+          "icon": "bosch-ic-stethoscope",
+          "copyOnLoad": true
+        }
+      ]
+    },
+    {
+      "name": "rexroth-deviceadmin",
+      "title": "Device Admin",
+      "version": "4.6.2",
+      "appDirectories": [
+        {
+          "name": "diagnosis",
+          "description": "Diagnosis settings",
+          "icon": "bosch-ic-stethoscope",
+          "copyOnLoad": true
+        },
+        {
+          "name": "remote-logging",
+          "description": "Log Management settings",
+          "icon": "bosch-ic-stethoscope",
+          "copyOnLoad": true,
+          "writeProtected": false
+        }
+      ]
+    },
+    {
+      "name": "rexroth-setup",
+      "title": "Setup",
+      "version": "4.6.2"
+    },
+    {
+      "name": "rexroth-solutions",
+      "title": "Solutions",
+      "version": "4.6.2"
+    },
+    {
+      "name": "rexroth-version-guard",
+      "title": "Version Guard",
+      "version": "4.6.0"
+    },
+    {
+      "name": "snapd",
+      "version": "2.75.2"
+    }
+  ]
+}

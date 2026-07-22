@@ -1,0 +1,39 @@
+{
+    "$persistence_header": {
+        "bfbs": "./bfbs/programs2.bfbs",
+        "version": "0.0.2"
+    },
+    "$schema": "./types/programs2_schema.json",
+    "callablePool": [
+        "persist-nvram"
+    ],
+    "programs": [
+        {
+            "callables": [
+                {
+                    "alias": "",
+                    "arguments": [],
+                    "id": "1",
+                    "index": 0,
+                    "name": "persist-nvram",
+                    "sync": {
+                        "after": [],
+                        "before": []
+                    },
+                    "watchdog": "WDG_NONE"
+                }
+            ],
+            "sequence": [
+                "1"
+            ],
+            "task": {
+                "affinity": 2,
+                "cycletime": 20000,
+                "event": "cyclic",
+                "name": "schedBackground",
+                "priority": 37,
+                "stacksize": 131072
+            }
+        }
+    ]
+}
