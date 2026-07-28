@@ -12,6 +12,20 @@
       "version": "20260317"
     },
     {
+      "name": "ctrlx-node-red",
+      "title": "Node-RED",
+      "version": "4.6.3+4.1.8-ctrlx",
+      "appDirectories": [
+        {
+          "name": "node-RED",
+          "description": "Node-RED configuration (userDir)",
+          "icon": "bosch-ic-directory",
+          "copyOnLoad": true,
+          "writeProtected": false
+        }
+      ]
+    },
+    {
       "name": "rexroth-arch01-hw",
       "title": "Hardware Support",
       "version": "4.6.1"
@@ -88,6 +102,33 @@
           "icon": "bosch-ic-stethoscope",
           "copyOnLoad": true,
           "writeProtected": false
+        }
+      ]
+    },
+    {
+      "name": "rexroth-ethercatmaster",
+      "title": "EtherCAT Master",
+      "version": "4.6.0",
+      "appDirectories": [
+        {
+          "name": "comm.ethercat.master",
+          "description": "EtherCAT Master",
+          "icon": "ctrlx-ic-ethercat",
+          "writeProtected": true
+        }
+      ]
+    },
+    {
+      "name": "rexroth-firewall",
+      "title": "Firewall",
+      "version": "4.6.0",
+      "appDirectories": [
+        {
+          "name": "firewall",
+          "description": "Firewall configuration data",
+          "icon": "bosch-ic-security",
+          "copyOnLoad": true,
+          "writeProtected": true
         }
       ]
     },

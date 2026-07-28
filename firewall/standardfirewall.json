@@ -1,0 +1,21 @@
+{
+  "filterRules": [],
+  "routingRules": [
+    {
+      "id": "VzZ3kUSB5RgCodjwBh7AtK",
+      "enabled": true,
+      "description": "192\u0026*;168\u0026*;2\u0026*;0 MASQ",
+      "ipVersion": "ip",
+      "protocol": "any",
+      "sourceAddress": "192.168.2.0/24",
+      "sourcePort": "*",
+      "destinationAddress": "*",
+      "destinationPort": "*",
+      "natType": "masquerade"
+    }
+  ],
+  "interfaceRules": [],
+  "filterDefaults": {
+    "defaultAction": "accept"
+  }
+}

@@ -8,6 +8,18 @@
         {
             "errors": true,
             "messages": false,
+            "unitName": "comm.ethercat.master-instances.ethercatmaster",
+            "warnings": false
+        },
+        {
+            "errors": true,
+            "messages": false,
+            "unitName": "comm.ethercat.master",
+            "warnings": false
+        },
+        {
+            "errors": true,
+            "messages": false,
             "unitName": "comm.framework.poll",
             "warnings": false
         },

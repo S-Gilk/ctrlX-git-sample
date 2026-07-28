@@ -1,0 +1,107 @@
+[
+    {
+        "id": "93284e3ff3568575",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ce62d55339a5347e",
+        "type": "file in",
+        "z": "93284e3ff3568575",
+        "name": "",
+        "filename": "",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 380,
+        "y": 140,
+        "wires": [
+            [
+                "ca5bb09304f2a4f6"
+            ]
+        ]
+    },
+    {
+        "id": "f234258b9076eac3",
+        "type": "inject",
+        "z": "93284e3ff3568575",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 140,
+        "wires": [
+            [
+                "ce62d55339a5347e",
+                "9067febd6eb8f628"
+            ]
+        ]
+    },
+    {
+        "id": "ca5bb09304f2a4f6",
+        "type": "debug",
+        "z": "93284e3ff3568575",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "9067febd6eb8f628",
+        "type": "file",
+        "z": "93284e3ff3568575",
+        "name": "",
+        "filename": "/var/snap/rexroth-solutions/common/solutions/activeConfiguration/node-RED/test.txt",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 450,
+        "y": 300,
+        "wires": [
+            [
+                "40c2cf36915ac327"
+            ]
+        ]
+    },
+    {
+        "id": "40c2cf36915ac327",
+        "type": "debug",
+        "z": "93284e3ff3568575",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 200,
+        "wires": []
+    }
+]

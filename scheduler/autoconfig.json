@@ -5,6 +5,7 @@
     },
     "$schema": "./types/programs2_schema.json",
     "callablePool": [
+        "fieldbuses-ethercat-master-instances-ethercatmaster",
         "persist-nvram"
     ],
     "programs": [
@@ -13,7 +14,62 @@
                 {
                     "alias": "",
                     "arguments": [],
-                    "id": "1",
+                    "id": "3",
+                    "index": 0,
+                    "name": "fieldbuses-ethercat-master-instances-ethercatmaster",
+                    "sync": {
+                        "after": [
+                            "fieldbuses-entry",
+                            "fieldbuses-ethercat-master-entry",
+                            "fieldbuses-ethercat-master-instances-ethercatmaster-entry"
+                        ],
+                        "before": [
+                            "fieldbuses-exit",
+                            "fieldbuses-ethercat-master-exit",
+                            "fieldbuses-ethercat-master-instances-ethercatmaster-exit"
+                        ]
+                    },
+                    "watchdog": "WDG_DEFAULT"
+                }
+            ],
+            "sequence": [
+                "3"
+            ],
+            "task": {
+                "affinity": 3,
+                "cycletime": 2000,
+                "event": "cyclic",
+                "name": "ctrlXAutomation",
+                "priority": 23,
+                "stacksize": 131072
+            },
+            "watchdog": {
+                "name": "cyclic",
+                "type": {
+                    "type": "CYCLE"
+                },
+                "variant": {
+                    "errorCount": 0,
+                    "errorReaction": {
+                        "class": {
+                            "type": "F6"
+                        },
+                        "configuration": {
+                            "type": "CONTINUE"
+                        },
+                        "maxConsecutiveErrors": 10
+                    },
+                    "reset": false
+                },
+                "variant_type": "Cyclic"
+            }
+        },
+        {
+            "callables": [
+                {
+                    "alias": "",
+                    "arguments": [],
+                    "id": "4",
                     "index": 0,
                     "name": "persist-nvram",
                     "sync": {
@@ -24,7 +80,7 @@
                 }
             ],
             "sequence": [
-                "1"
+                "4"
             ],
             "task": {
                 "affinity": 2,
